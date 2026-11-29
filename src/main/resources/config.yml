@@ -1,6 +1,6 @@
 # FirestarDrop | Paper 1.21.4
 # /drop otwiera "Drop z withera" jako pierwsze.
-# Każdy menu item edytujesz: slot/material/name/lore/custom-model-data.
+# Itemy możesz dodawać w /dropadmin przez przeniesienie ich z ekwipunku do GUI.\n# Każdy wpis edytujesz: slot/material/name/lore/custom-model-data.
 # action: open:ID_MENU przechodzi do innego menu; close zamyka.
 # StormItems: dla własnego modelu ustaw bazowy material i custom-model-data
 # zgodne z konfiguracją/resource packiem StormItems. To GUI podglądowe, nie
