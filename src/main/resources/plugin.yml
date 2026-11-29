@@ -1,0 +1,12 @@
+name: FirestarDrop
+version: 1.0.0
+main: pl.firestar.drop.FirestarDrop
+api-version: '1.21'
+commands:
+  drop:
+    description: Otwiera menu dropów
+  dropadmin:
+    description: Panel edycji dropów
+permissions:
+  firestardrop.admin:
+    default: op

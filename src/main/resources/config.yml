@@ -1,0 +1,71 @@
+# FirestarDrop | Paper 1.21.4
+# /drop otwiera "Drop z withera" jako pierwsze.
+# Każdy menu item edytujesz: slot/material/name/lore/custom-model-data.
+# action: open:ID_MENU przechodzi do innego menu; close zamyka.
+# StormItems: dla własnego modelu ustaw bazowy material i custom-model-data
+# zgodne z konfiguracją/resource packiem StormItems. To GUI podglądowe, nie
+# pobiera automatycznie itemów z API StormItems.
+main-menu: wither
+menus:
+  wither:
+    title: "&8Drop z withera"
+    rows: 6
+    fill: true
+    filler: {material: GRAY_STAINED_GLASS_PANE, name: " ", lore: []}
+    items:
+      overview: {slot: 13, material: NETHER_STAR, name: "&bDrop z withera", lore: ["&7» &fZnajdziesz tutaj wszystkie dropy, które", "&7» &fmożesz zdobyć!", "", "&7» &eSystem nagradzania &fdziała następująco:", "&7» &eTOP 1 &fotrzymuje 1 losową nagrodę", "", "&7» &aKliknij, aby wyświetlić!"], action: "open:wither-items"}
+      storm: {slot: 10, material: PAPER, name: "&dDrop ze smoka kresu", lore: ["&7» &fKliknij, aby zobaczyć drop smoka."], action: "open:smok"}
+      enderman: {slot: 12, material: ENDER_PEARL, name: "&5Drop z endermana", lore: ["&7» &fDodatkowe przedmioty, które możesz zdobyć!", "&7» &aKliknij, aby wyświetlić!"], action: "open:enderman"}
+      najazd: {slot: 14, material: SPAWNER, name: "&cDrop z najazdu", lore: ["&7» &fCodzienny najazd na Anarchię (17:00-19:00)", "&7» &fDołącz pod &e/raid &7(500$)", "", "&7» &fPo każdej pokonanej fali skrabie obozu", "&7» &fwyrzucą 6 losowych przedmiotów!", "", "&7» &eEventowe Skrzynki!", "", "&7» &aKliknij, aby wyświetlić pulę!"], action: "open:najazd"}
+      player: {slot: 16, material: RED_DYE, name: "&cDrop z gracza", lore: ["&7» &fDrop z graczy po pokonaniu."], action: "open:gracz"}
+      stone: {slot: 22, material: STONE, name: "&7Drop z kamienia", lore: ["&7» &fDodatkowe przedmioty, które możesz zdobyć!", "&7» &aKliknij, aby wyświetlić!"], action: "open:kamien"}
+      close: {slot: 49, material: BARRIER, name: "&cZamknij", lore: [], action: close}
+  wither-items:
+    title: "&8Drop z withera"
+    rows: 6
+    fill: true
+    filler: {material: GRAY_STAINED_GLASS_PANE, name: " ", lore: []}
+    items:
+      drop1: {slot: 10, material: PAPER, name: "&dStormItem - ustaw CMD", lore: ["&7Przykładowy wpis - edytuj w configu"], custom-model-data: 0}
+      drop2: {slot: 11, material: PAPER, name: "&dStormItem - ustaw CMD", lore: ["&7Przykładowy wpis - edytuj w configu"], custom-model-data: 0}
+      back: {slot: 49, material: ARROW, name: "&eWróć", lore: [], action: "open:wither"}
+  smok:
+    title: "&dDrop ze smoka kresu"
+    rows: 6
+    fill: true
+    filler: {material: GRAY_STAINED_GLASS_PANE, name: " ", lore: []}
+    items:
+      item1: {slot: 10, material: PAPER, name: "&dStormItem - smok", lore: ["&7Ustaw właściwy model i opis"], custom-model-data: 0}
+      back: {slot: 49, material: ARROW, name: "&eWróć", lore: [], action: "open:wither"}
+  enderman:
+    title: "&5Drop z endermana"
+    rows: 6
+    fill: true
+    filler: {material: GRAY_STAINED_GLASS_PANE, name: " ", lore: []}
+    items:
+      pearl: {slot: 22, material: ENDER_PEARL, name: "&5Ender Pearl", lore: ["&7Drop endermana"]}
+      back: {slot: 49, material: ARROW, name: "&eWróć", lore: [], action: "open:wither"}
+  najazd:
+    title: "&cDrop z najazdu"
+    rows: 6
+    fill: true
+    filler: {material: GRAY_STAINED_GLASS_PANE, name: " ", lore: []}
+    items:
+      item1: {slot: 10, material: PAPER, name: "&eNagroda najazdu", lore: ["&7Wstaw item i model"], custom-model-data: 0}
+      back: {slot: 49, material: ARROW, name: "&eWróć", lore: [], action: "open:wither"}
+  gracz:
+    title: "&cDrop z gracza"
+    rows: 6
+    fill: true
+    filler: {material: GRAY_STAINED_GLASS_PANE, name: " ", lore: []}
+    items:
+      heart: {slot: 22, material: RED_DYE, name: "&cDodatkowe serce", lore: ["&7Kliknij FFA/tryb dropu w konfiguracji"], custom-model-data: 0}
+      back: {slot: 49, material: ARROW, name: "&eWróć", lore: [], action: "open:wither"}
+  kamien:
+    title: "&7Drop z kamienia"
+    rows: 6
+    fill: true
+    filler: {material: GRAY_STAINED_GLASS_PANE, name: " ", lore: []}
+    items:
+      item1: {slot: 22, material: STONE, name: "&7Dodatkowy drop", lore: ["&7Edytuj item w configu"]}
+      back: {slot: 49, material: ARROW, name: "&eWróć", lore: [], action: "open:wither"}
