@@ -1,0 +1,18 @@
+# Domyślna szansa (w %) dla przedmiotu dodanego do dropu
+default-chance: 10.0
+
+# Wiadomości (format MiniMessage)
+messages:
+  prefix: "<dark_gray>[<gold>Drop</gold>]</dark_gray> "
+  no-permission: "<red>Nie masz uprawnień do tej komendy."
+  only-player: "<red>Ta komenda jest tylko dla graczy."
+  no-categories: "<red>Brak skonfigurowanych kategorii dropu."
+  boss-reward: "<green>Zająłeś <gold>TOP 1</gold> w obrażeniach i otrzymujesz nagrodę: <white>%item%"
+
+# Integracja ze STORMITEMY: /stormitemy giveItem <id> działa też dla przedmiotów z items.yml
+# (np. fragment_withera, zloty_bilet, kamien_kowalski). Bez ingerencji w plik jar STORMITEMY.
+stormitemy-hook:
+  enabled: true
+  # ID, które ma już sam STORMITEMY - zostają obsługiwane przez niego
+  skip-ids:
+    - kosa

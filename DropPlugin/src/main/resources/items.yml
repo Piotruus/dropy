@@ -1,0 +1,75 @@
+# Przedmioty eventowe. Kolory: &a, &l itd. (oraz hex &#RRGGBB nie jest wspierany - użyj &x&R&R&G&G&B&B).
+# Można dodawać własne przedmioty - wystarczy skopiować blok i zmienić ID.
+#
+# ability.type:
+#   NONE          - brak zdolności
+#   ON_HIT_EFFECT - uderzenie nakłada efekty na trafionego (z cooldownem w sekundach)
+# ability.effects: "TYP_EFEKTU:sekundy:poziom(od 0)", np. "BLINDNESS:5:0"
+# Placeholdery w wiadomościach: {PLAYER} (uderzający), {TARGET} (trafiony)
+#
+# Opcjonalnie: custom-model-data: 1  (jeśli masz resource pack z własnymi teksturami)
+items:
+  fragment_withera:
+    material: BLACK_DYE
+    name: "&4&lFragment withera"
+    lore:
+      - "&8 » &7Fragment ten wydropisz ze &cskałek"
+      - "&8 » &7w &fnetherze&7! Uzbieraj &e16 sztuk&7, aby"
+      - "&8 » &7przywołać bossa &6&lWITHERA &7w komnacie"
+      - "&8 » &7znajdującej się obok spawna netheru!"
+    glow: false
+    unbreakable: false
+    flags: []
+
+  zloty_bilet:
+    material: GOLD_INGOT
+    name: "&e&lZłoty bilet"
+    lore:
+      - "&8 » &7Jest to przedmiot zdobyty z"
+      - "&8 » &fpobicia rekordu Polski&7!"
+      - ""
+      - "&8 » &7Ten unikalny przedmiot pozwoli"
+      - "&8 » &7tobie w przyszłości wykorzystać go"
+      - "&8 » &7na &fekstremalny przywilej&7!"
+    glow: true
+    unbreakable: false
+    flags: []
+
+  kamien_kowalski:
+    material: GRAY_DYE
+    name: "&c&lKamień kowalski"
+    lore:
+      - "&8 » &7Powoduje, że przedmiot po ulepszeniu"
+      - "&8 » &7u &fKowala &7nie cofa swojego poziomu w"
+      - "&8 » &7przypadku &eniepowodzenia&7!"
+    glow: false
+    unbreakable: false
+    flags: []
+
+  kosa:
+    material: NETHERITE_HOE
+    name: "&8&lKosa"
+    lore:
+      - "&8 » &7Jest to przedmiot z:"
+      - "&8 » &feventu halloween (2023)"
+      - ""
+      - "&8 » &7Twoje uderzenie może &fco minutę"
+      - "&8 » &7przestraszyć przeciwnika nadając"
+      - "&8 » &7mu efekty utrudniające widoczność."
+    glow: false
+    unbreakable: true
+    enchantments:
+      - "MENDING:1"
+      - "UNBREAKING:3"
+    flags:
+      - HIDE_ENCHANTS
+      - HIDE_UNBREAKABLE
+      - HIDE_ATTRIBUTES
+    ability:
+      type: ON_HIT_EFFECT
+      cooldown: 60
+      effects:
+        - "BLINDNESS:5:0"
+        - "DARKNESS:10:0"
+      attacker-message: "&7Oślepiłeś &8{TARGET}&7!"
+      victim-message: "&7Zostałeś oślepiony przez &8{PLAYER}&7!"
